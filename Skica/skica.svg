@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="980" viewBox="0 0 1700 980" font-family="Arial, sans-serif"><defs><marker id="U" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f6fb5"/></marker><marker id="T" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0560b"/></marker><marker id="K" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444"/></marker></defs><rect width="1700" height="980" fill="#fff"/><text x="850" y="38" font-size="26" text-anchor="middle" fill="#222" font-weight="bold">Skica implementacije projekta: kolaborativni servis</text>
+<rect x="30" y="70" width="240" height="850" rx="8" fill="#eef6ee" stroke="#4b8b4b" stroke-width="2"/>
+<text x="150" y="100" font-size="19" text-anchor="middle" fill="#222" font-weight="bold">MENADŽERI</text>
+<text x="150" y="122" font-size="14" text-anchor="middle" fill="#555">rade istovremeno</text>
+<rect x="1430" y="70" width="240" height="850" rx="8" fill="#f6eefa" stroke="#8351a3" stroke-width="2"/>
+<text x="1550" y="100" font-size="19" text-anchor="middle" fill="#222" font-weight="bold">ZAPOSLENI</text>
+<text x="1550" y="122" font-size="14" text-anchor="middle" fill="#555">rade istovremeno</text>
+<rect x="60" y="190" width="180" height="110" rx="8" fill="#fff" stroke="#4b8b4b" stroke-width="2"/>
+<text x="150" y="222" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Menadžer 1</text>
+<text x="150" y="250" font-size="14" text-anchor="middle" fill="#222">prati stanje,</text>
+<text x="150" y="270" font-size="14" text-anchor="middle" fill="#222">dodaje zadatke</text>
+<rect x="1460" y="190" width="180" height="110" rx="8" fill="#fff" stroke="#8351a3" stroke-width="2"/>
+<text x="1550" y="222" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Zaposleni 1</text>
+<text x="1550" y="250" font-size="14" text-anchor="middle" fill="#222">preuzima, prihvata</text>
+<text x="1550" y="270" font-size="14" text-anchor="middle" fill="#222">i završava zadatke</text>
+<rect x="60" y="400" width="180" height="110" rx="8" fill="#fff" stroke="#4b8b4b" stroke-width="2"/>
+<text x="150" y="432" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Menadžer 2</text>
+<text x="150" y="460" font-size="14" text-anchor="middle" fill="#222">prati stanje,</text>
+<text x="150" y="480" font-size="14" text-anchor="middle" fill="#222">dodaje zadatke</text>
+<rect x="1460" y="400" width="180" height="110" rx="8" fill="#fff" stroke="#8351a3" stroke-width="2"/>
+<text x="1550" y="432" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Zaposleni 2</text>
+<text x="1550" y="460" font-size="14" text-anchor="middle" fill="#222">preuzima, prihvata</text>
+<text x="1550" y="480" font-size="14" text-anchor="middle" fill="#222">i završava zadatke</text>
+<rect x="60" y="610" width="180" height="110" rx="8" fill="#fff" stroke="#4b8b4b" stroke-width="2"/>
+<text x="150" y="642" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Menadžer N</text>
+<text x="150" y="670" font-size="14" text-anchor="middle" fill="#222">prati stanje,</text>
+<text x="150" y="690" font-size="14" text-anchor="middle" fill="#222">dodaje zadatke</text>
+<rect x="1460" y="610" width="180" height="110" rx="8" fill="#fff" stroke="#8351a3" stroke-width="2"/>
+<text x="1550" y="642" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Zaposleni N</text>
+<text x="1550" y="670" font-size="14" text-anchor="middle" fill="#222">preuzima, prihvata</text>
+<text x="1550" y="690" font-size="14" text-anchor="middle" fill="#222">i završava zadatke</text>
+<text x="150" y="565" font-size="24" text-anchor="middle" fill="#222" font-weight="bold">...</text>
+<text x="1550" y="565" font-size="24" text-anchor="middle" fill="#222" font-weight="bold">...</text>
+<text x="150" y="770" font-size="14" text-anchor="middle" fill="#222">korisničko ime se</text>
+<text x="150" y="790" font-size="14" text-anchor="middle" fill="#222">čuva u .txt fajlu</text>
+<text x="1550" y="770" font-size="14" text-anchor="middle" fill="#222">korisničko ime se</text>
+<text x="1550" y="790" font-size="14" text-anchor="middle" fill="#222">čuva u .txt fajlu</text>
+<rect x="640" y="70" width="420" height="850" rx="8" fill="#fbfbf3" stroke="#777" stroke-width="2"/>
+<text x="850" y="100" font-size="19" text-anchor="middle" fill="#222" font-weight="bold">SERVER (kolaborativni servis)</text>
+<rect x="665" y="120" width="370" height="200" rx="8" fill="#e4f0fb" stroke="#1f6fb5" stroke-width="2"/>
+<text x="850" y="205" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">UDP utičnica, port 50000</text>
+<text x="850" y="232" font-size="15" text-anchor="middle" fill="#222">prijava i preuzimanje informacija</text>
+<rect x="665" y="345" width="370" height="270" rx="8" fill="#fdebdc" stroke="#c0560b" stroke-width="2"/>
+<text x="850" y="445" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">TCP utičnice, port 51000</text>
+<text x="850" y="472" font-size="15" text-anchor="middle" fill="#222">jedna za prijem novih konekcija i</text>
+<text x="850" y="493" font-size="15" text-anchor="middle" fill="#222">po jedna za svakog klijenta</text>
+<text x="850" y="520" font-size="15" text-anchor="middle" fill="#222">promjene stanja sistema</text>
+<rect x="665" y="645" width="370" height="60" rx="8" fill="#fff" stroke="#444" stroke-width="2"/>
+<text x="850" y="670" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Socket.Select</text>
+<text x="850" y="692" font-size="14" text-anchor="middle" fill="#222">čeka događaj na svim utičnicama</text>
+<rect x="665" y="735" width="370" height="72" rx="8" fill="#fff" stroke="#444" stroke-width="2"/>
+<text x="850" y="758" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Obrada poruke</text>
+<text x="850" y="778" font-size="14" text-anchor="middle" fill="#222">prepoznaje poruku, čita ili mijenja podatke</text>
+<text x="850" y="797" font-size="14" text-anchor="middle" fill="#222">i šalje odgovor istom utičnicom</text>
+<rect x="665" y="837" width="370" height="70" rx="8" fill="#fff" stroke="#444" stroke-width="2"/>
+<text x="850" y="860" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Dictionary&lt;menadžer, lista zadataka&gt;</text>
+<text x="850" y="882" font-size="14" text-anchor="middle" fill="#222">lista prijavljenih zaposlenih</text>
+<text x="850" y="900" font-size="14" text-anchor="middle" fill="#222">lista povezanih klijenata</text>
+<line x1="850" y1="615" x2="850" y2="643" stroke="#444" stroke-width="2.5" marker-end="url(#K)"/>
+<line x1="850" y1="705" x2="850" y2="733" stroke="#444" stroke-width="2.5" marker-end="url(#K)"/>
+<line x1="850" y1="807" x2="850" y2="835" stroke="#444" stroke-width="2.5" marker-end="url(#K)"/>
+<line x1="274" y1="160" x2="661" y2="160" stroke="#1f6fb5" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#U)"/>
+<text x="467.5" y="152" font-size="15" text-anchor="middle" fill="#222">MENADZER:[korisnicko ime]</text>
+<line x1="661" y1="205" x2="274" y2="205" stroke="#1f6fb5" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#U)"/>
+<text x="467.5" y="197" font-size="15" text-anchor="middle" fill="#222">adresa i port TCP utičnice</text>
+<line x1="274" y1="250" x2="661" y2="250" stroke="#1f6fb5" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#U)"/>
+<text x="467.5" y="242" font-size="15" text-anchor="middle" fill="#222">ZADACI:[korisnicko ime]</text>
+<line x1="661" y1="295" x2="274" y2="295" stroke="#1f6fb5" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#U)"/>
+<text x="467.5" y="287" font-size="15" text-anchor="middle" fill="#222">lista zadataka</text>
+<text x="467.5" y="313" font-size="14" text-anchor="middle" fill="#555">(u toku i završeni sa komentarom)</text>
+<line x1="274" y1="385" x2="661" y2="385" stroke="#c0560b" stroke-width="2.5" marker-end="url(#T)"/>
+<text x="467.5" y="377" font-size="15" text-anchor="middle" fill="#222">konekcija i MENADZER:[korisnicko ime]</text>
+<line x1="274" y1="435" x2="661" y2="435" stroke="#c0560b" stroke-width="2.5" marker-end="url(#T)"/>
+<text x="467.5" y="427" font-size="15" text-anchor="middle" fill="#222">DODAJ</text>
+<line x1="274" y1="485" x2="661" y2="485" stroke="#c0560b" stroke-width="2.5" marker-end="url(#T)"/>
+<text x="467.5" y="477" font-size="15" text-anchor="middle" fill="#222">objekat ZadatakProjekta</text>
+<line x1="274" y1="535" x2="661" y2="535" stroke="#c0560b" stroke-width="2.5" marker-end="url(#T)"/>
+<text x="467.5" y="527" font-size="15" text-anchor="middle" fill="#222">[nazivZadatka]:[novi rok]</text>
+<line x1="661" y1="585" x2="274" y2="585" stroke="#c0560b" stroke-width="2.5" marker-end="url(#T)"/>
+<text x="467.5" y="577" font-size="15" text-anchor="middle" fill="#222">potvrda ili greška</text>
+<line x1="1426" y1="180" x2="1039" y2="180" stroke="#1f6fb5" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#U)"/>
+<text x="1232.5" y="172" font-size="15" text-anchor="middle" fill="#222">ZAPOSLENI:[korisnicko ime]</text>
+<line x1="1039" y1="240" x2="1426" y2="240" stroke="#1f6fb5" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#U)"/>
+<text x="1232.5" y="232" font-size="15" text-anchor="middle" fill="#222">adresa i port TCP utičnice</text>
+<line x1="1426" y1="375" x2="1039" y2="375" stroke="#c0560b" stroke-width="2.5" marker-end="url(#T)"/>
+<text x="1232.5" y="367" font-size="15" text-anchor="middle" fill="#222">konekcija i ZAPOSLENI:[korisnicko ime]</text>
+<line x1="1426" y1="420" x2="1039" y2="420" stroke="#c0560b" stroke-width="2.5" marker-end="url(#T)"/>
+<text x="1232.5" y="412" font-size="15" text-anchor="middle" fill="#222">LISTA</text>
+<line x1="1039" y1="465" x2="1426" y2="465" stroke="#c0560b" stroke-width="2.5" marker-end="url(#T)"/>
+<text x="1232.5" y="457" font-size="15" text-anchor="middle" fill="#222">lista nezavršenih zadataka</text>
+<line x1="1426" y1="510" x2="1039" y2="510" stroke="#c0560b" stroke-width="2.5" marker-end="url(#T)"/>
+<text x="1232.5" y="502" font-size="15" text-anchor="middle" fill="#222">[naziv zadatka]</text>
+<line x1="1426" y1="555" x2="1039" y2="555" stroke="#c0560b" stroke-width="2.5" marker-end="url(#T)"/>
+<text x="1232.5" y="547" font-size="15" text-anchor="middle" fill="#222">[naziv zadatka]:Završen:[komentar]</text>
+<line x1="1039" y1="600" x2="1426" y2="600" stroke="#c0560b" stroke-width="2.5" marker-end="url(#T)"/>
+<text x="1232.5" y="592" font-size="15" text-anchor="middle" fill="#222">potvrda ili greška</text>
+<line x1="560" y1="950" x2="620" y2="950" stroke="#1f6fb5" stroke-width="2.5" stroke-dasharray="9 6"/>
+<text x="630" y="955" font-size="15" text-anchor="start" fill="#222">UDP: prijava i preuzimanje informacija</text>
+<line x1="930" y1="950" x2="990" y2="950" stroke="#c0560b" stroke-width="2.5"/>
+<text x="1000" y="955" font-size="15" text-anchor="start" fill="#222">TCP: promjene stanja (komentar nije obavezan)</text></svg>

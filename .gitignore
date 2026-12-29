@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+*.pdf
+menadzer*.txt
+zaposleni*.txt
